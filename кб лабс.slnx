@@ -1,0 +1,31 @@
+<Solution>
+  <Folder Name="/lab 2/">
+    <Project Path="2-1/2-1.csproj" Id="63a009a8-2a56-4efd-ab1b-379e351b2008" />
+    <Project Path="2-2/2-2.csproj" Id="0b1037a6-4cd7-4e84-9bd7-8724e4b4e54b" />
+    <Project Path="2-3/2-3.csproj" Id="7c5aab05-9f73-4f37-ba47-01ca760598d3" />
+  </Folder>
+  <Folder Name="/lab 3/">
+    <Project Path="3.1/3.1.csproj" Id="f7382030-3bb4-467c-bc0e-9c675da697e9" />
+    <Project Path="3.2/3.2.csproj" Id="c892a1cd-da9d-4da5-9b25-f40b443ce570" />
+  </Folder>
+  <Folder Name="/lab 4.1/">
+    <Project Path="4.1/4.1.csproj" Id="c3114412-f3d3-4184-8571-9f1d4e752210" />
+  </Folder>
+  <Folder Name="/lab 5/">
+    <Project Path="5.1/5.1.csproj" Id="606b1c2d-e419-4764-8b19-c231b14a2779" />
+    <Project Path="5.2/5.2.csproj" Id="3525da87-3a61-44b1-8501-31fdddd49a3d" />
+  </Folder>
+  <Folder Name="/lab 7/">
+    <Project Path="7.1/7.1.csproj" Id="c4f99411-cdb1-48a2-827f-691906f5796f" />
+  </Folder>
+  <Folder Name="/лаб 1/">
+    <Project Path="1.1/1.1.csproj" />
+    <Project Path="1.2/1.2.csproj" />
+  </Folder>
+  <Folder Name="/лаб 6/">
+    <Project Path="6.1/LAB6_OIB_.csproj" Id="04ffed49-12ec-4449-83ee-82012dddc568" />
+  </Folder>
+  <Folder Name="/лаб 8/">
+    <Project Path="лаб 8/лаб 8.csproj" Id="4e24211a-f96d-457a-bad7-8e4d6641ffb5" />
+  </Folder>
+</Solution>
